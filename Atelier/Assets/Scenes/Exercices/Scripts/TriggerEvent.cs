@@ -5,13 +5,11 @@ namespace Scenes.Exercices.Scripts
 {
     public class TriggerEvent : MonoBehaviour
     {
-        //[SerializeField] private UnityAction _onTriggered;
-        public Action OnTriggeredEvent;
 
         private void OnTriggerEnter(Collider other)
         {
             Debug.Log("Triggered");
-            OnTriggeredEvent?.Invoke();
+            GlobalEvent.OnTriggeredEvent?.Invoke();
         }
         
         // action Funciton tests
