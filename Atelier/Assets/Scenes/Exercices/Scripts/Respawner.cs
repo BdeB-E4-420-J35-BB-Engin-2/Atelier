@@ -5,6 +5,7 @@ namespace Scenes.Exercices.Scripts
 {
     public class Respawner : MonoBehaviour
     {
+        [SerializeField] private TriggerEvent _triggerEvent;
         private Vector3 _respawnPoint;
         private Rigidbody _rigidbody;
 
@@ -15,6 +16,7 @@ namespace Scenes.Exercices.Scripts
 
         private void Start()
         {
+            _triggerEvent.OnTriggeredEvent = Respawn;
             _respawnPoint = transform.position;
         }
 
