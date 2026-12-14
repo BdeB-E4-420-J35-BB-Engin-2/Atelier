@@ -16,7 +16,8 @@ namespace Scenes.Exercices.Scripts
 
         private void Update()
         {
-            transform.position = Vector3.Lerp(_startPoint, _startPoint + _offset, Time.time / _duration);
+            var p = Mathf.PingPong(Time.time / _duration, 1f);
+            transform.position = Vector3.Lerp(_startPoint, _startPoint + _offset, p);
         }
     }
 }
