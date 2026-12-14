@@ -15,13 +15,13 @@ namespace Scenes.Exercices.Scripts
 
         private void Start()
         {
-            GlobalEvent.OnTriggeredEvent = Respawn;
+            GlobalEvent.OnTriggeredEvent += Respawn;
             _respawnPoint = transform.position;
         }
 
         private void OnDestroy()
         {
-            GlobalEvent.OnTriggeredEvent = null;
+            GlobalEvent.OnTriggeredEvent -= Respawn;
         }
 
         private void OnCollisionEnter(Collision collision)

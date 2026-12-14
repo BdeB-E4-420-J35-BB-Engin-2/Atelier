@@ -9,10 +9,9 @@ namespace Scenes.Exercices.Scripts
         private void OnTriggerEnter(Collider other)
         {
             Debug.Log("Triggered");
-            GlobalEvent.OnTriggeredEvent?.Invoke();
         }
         
-        // action Funciton tests
+        // action Function tests
         private void TestActionFunction()
         {
             // Création d'une action lambda
