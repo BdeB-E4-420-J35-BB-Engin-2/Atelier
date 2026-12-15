@@ -283,7 +283,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 1920
+  m_VersionIndex: 1935
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
@@ -487,6 +487,7 @@ GameObject:
   - component: {fileID: 6180435897621928377}
   - component: {fileID: 5735753287592049393}
   - component: {fileID: 3856307179336127466}
+  - component: {fileID: 1798227463609909584}
   m_Layer: 0
   m_Name: AnimBall
   m_TagString: Untagged
@@ -503,7 +504,7 @@ Transform:
   m_GameObject: {fileID: 6041505095834039917}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: 0}
+  m_LocalPosition: {x: 0, y: 0.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -600,67 +601,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Scenes.Exercices.Scripts.CurveMotion
   _offset: {x: 0, y: 3, z: 0}
-  _duration: 2
+  _duration: 1
   _curve:
     serializedVersion: 2
     m_Curve:
     - serializedVersion: 3
       time: 0
       value: 0
-      inSlope: 0
-      outSlope: 0
+      inSlope: 2
+      outSlope: 2
       tangentMode: 0
       weightedMode: 0
       inWeight: 0
       outWeight: 0
     - serializedVersion: 3
-      time: 0.24565649
-      value: 1.068512
-      inSlope: 0.15477785
-      outSlope: 0.15477785
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.4267366
-    - serializedVersion: 3
-      time: 0.3842817
-      value: 0.8894833
-      inSlope: 0.022031788
-      outSlope: 0.022031788
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.51717085
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 0.45346057
-      value: 1.001883
-      inSlope: 0.021213714
-      outSlope: 0.021213714
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.9348022
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 0.8710427
-      value: -0.10683444
-      inSlope: 0.049106296
-      outSlope: 0.049106296
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.19013412
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 0.95537865
-      value: 0.09138652
-      inSlope: -0.15045395
-      outSlope: -0.15045395
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.65139914
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1.0046387
-      value: -0.0038604736
+      time: 1
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -670,6 +626,19 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1798227463609909584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6041505095834039917}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d6e4b17403d4c60934fde71f4d5d511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Scenes.Exercices.Scripts.SquatchStretch
+  _height: 3
 --- !u!1 &6060530141356943920
 GameObject:
   m_ObjectHideFlags: 0
@@ -919,7 +888,7 @@ MonoBehaviour:
   m_PreserveMeshAssetOnDestroy: 0
   assetGuid: 
   m_Mesh: {fileID: 0}
-  m_VersionIndex: 1744
+  m_VersionIndex: 1759
   m_IsSelectable: 1
   m_SelectedFaces: 
   m_SelectedEdges: []
